@@ -42,7 +42,7 @@ Open the Serial Monitor at **115200 baud** (`\n` or `\r\n` line endings) to inte
 
 ```text
 ├── RingBuffer.hpp   # Header-only templated circular buffer (std::array backed)
-├── sketch.ino       # State machine, non-blocking scheduler, and zero-copy CLI parser
+├── Embedded Simulation.ino       # State machine, non-blocking scheduler, and zero-copy CLI parser
 ├── diagram.json     # Wokwi virtual circuit wiring definition
 └── README.md
 ```
@@ -53,7 +53,7 @@ Open the Serial Monitor at **115200 baud** (`\n` or `\r\n` line endings) to inte
 
 ### Option 1: Browser Simulation (Wokwi)
 1. Open a new **ESP32** project in [Wokwi](https://wokwi.com).
-2. Create `RingBuffer.hpp` and paste the header code; replace `sketch.ino` and `diagram.json` with the files from this repository.
+2. Create `RingBuffer.hpp` and paste the header code; replace `Embedded Simulation.ino` and `diagram.json` with the files from this repository.
 3. Click **Start Simulation**, open the Serial Monitor, and twist the potentiometer or send CLI commands.
 
 ### Option 2: Physical ESP32 Hardware
