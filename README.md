@@ -41,9 +41,9 @@ Open the Serial Monitor at **115200 baud** (`\n` or `\r\n` line endings) to inte
 ## Project Structure
 
 ```text
-├── RingBuffer.hpp   # Header-only templated circular buffer (std::array backed)
+├── RingBuffer.hpp                # Header-only templated circular buffer (std::array backed)
 ├── Embedded Simulation.ino       # State machine, non-blocking scheduler, and zero-copy CLI parser
-├── diagram.json     # Wokwi virtual circuit wiring definition
+├── diagram.json                  # Wokwi virtual circuit wiring definition
 └── README.md
 ```
 
