@@ -2,7 +2,7 @@
 
 The following is a deterministic embedded C++17 firmware for the **ESP32** that samples analog sensor data on a non-blocking schedule, buffers history in a fixed-capacity circular buffer, and processes real-time UART commands without dynamic heap allocation.
 
-## Key Engineering Highlights
+## Key Functions
 
 * **Zero Dynamic Allocation:** Eliminates heap fragmentation risks (`new`, `delete`, `String`, `std::vector`) by pre-allocating all storage statically via `std::array` and `constexpr` constants.
 * **Templated Ring Buffer (`RingBuffer<T, Capacity>`):** Provides O(1) insertion and FIFO retrieval with automatic oldest-sample overwrite when full.
